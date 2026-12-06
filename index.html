@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EtchPro Laser Engraving — Custom Gifts in Fort Worth, Texas</title>
+  <meta name="description" content="Custom gifts and laser engraving in Fort Worth, TX. Hats, tumblers, gifts, and business and promotional items. Personalized for you. Made by EtchPro." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #090807;
+      --bg-2: #100e0c;
+      --bg-elev: #161310;
+      --bg-card: #1b1713;
+      --wood: #2a1c12;
+      --wood-lit: #3a2818;
+      --orange: #e8892d;
+      --orange-hot: #ff9f45;
+      --orange-deep: #c45c14;
+      --orange-dim: #a85a1a;
+      --silver: #d4d0c8;
+      --silver-dim: #8f8a82;
+      --cream: #f3eee6;
+      --text: #f4f0e8;
+      --text-dim: #b9b3a8;
+      --blush: #f7ecee;
+      --blush-2: #f3dce0;
+      --rose: #c45b6c;
+      --rose-deep: #8e3d4c;
+      --white: #fff;
+      --line: rgba(232, 137, 45, 0.22);
+      --nav-h: 76px;
+      --max: 1140px;
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--bg); }
+    body {
+      font-family: "Outfit", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; color: inherit; }
+    h1, h2, h3, .wordmark { font-weight: 400; }
+
+    .wrap {
+      width: min(var(--max), calc(100% - 40px));
+      margin-inline: auto;
+    }
+
+    /* ---------- logo ---------- */
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-mark {
+      width: 46px;
+      height: 46px;
+      flex: 0 0 46px;
+      filter: drop-shadow(0 0 8px rgba(232, 137, 45, 0.55));
+    }
+    .logo-word {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+    .logo-word .wm {
+      font-family: "Bebas Neue", sans-serif;
+      font-size: 1.35rem;
+      letter-spacing: 0.12em;
+    }
+    .logo-word .wm span { color: var(--orange); }
+    .logo-word .sub {
+      font-size: 0.62rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--silver-dim);
+      margin-top: 3px;
+    }
+
+    /* ---------- nav ---------- */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      height: var(--nav-h);
+      display: flex;
+      align-items: center;
+      background: rgba(9, 8, 7, 0.86);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner {
+      width: min(var(--max), calc(100% - 40px));
+      margin-inline: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px 22px;
+      list-style: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--silver);
+    }
+    .nav-links a {
+      padding: 6px 0;
+      position: relative;
+    }
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      height: 1px;
+      background: var(--orange);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.25s ease;
+    }
+    .nav-links a:hover { color: var(--white); }
+    .nav-links a:hover::after { transform: scaleX(1); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-weight: 600;
+      font-size: 0.95rem;
+      letter-spacing: 0.01em;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+    }
+    .btn-primary {
+      background: linear-gradient(180deg, var(--orange-hot), var(--orange-deep));
+      color: #1a0d04;
+      box-shadow: 0 0 0 1px rgba(255, 200, 120, 0.15), 0 8px 24px rgba(196, 92, 20, 0.35);
+    }
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 0 24px rgba(255, 159, 69, 0.4), 0 10px 28px rgba(196, 92, 20, 0.4);
+    }
+    .btn-ghost {
+      background: transparent;
+      color: var(--cream);
+      border-color: rgba(232, 137, 45, 0.45);
+    }
+    .btn-ghost:hover {
+      border-color: var(--orange);
+      background: rgba(232, 137, 45, 0.08);
+    }
+    .btn-rose {
+      background: var(--rose);
+      color: var(--white);
+      box-shadow: 0 8px 22px rgba(142, 61, 76, 0.28);
+    }
+    .btn-rose:hover { background: var(--rose-deep); transform: translateY(-1px); }
+    .btn-dark {
+      background: #1a1210;
+      color: var(--cream);
+      border-color: #1a1210;
+    }
+    .btn-dark:hover { background: #2a1c16; }
+    .nav-cta { flex-shrink: 0; padding: 10px 18px; font-size: 0.88rem; }
+
+    .nav-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border: 0;
+      background: transparent;
+      cursor: pointer;
+      position: relative;
+    }
+    .nav-toggle span,
+    .nav-toggle span::before,
+    .nav-toggle span::after {
+      position: absolute;
+      left: 11px;
+      width: 22px;
+      height: 2px;
+      background: var(--cream);
+      border-radius: 2px;
+      transition: transform 0.2s, opacity 0.2s;
+    }
+    .nav-toggle span { top: 21px; }
+    .nav-toggle span::before,
+    .nav-toggle span::after { content: ""; left: 0; }
+    .nav-toggle span::before { top: -7px; }
+    .nav-toggle span::after { top: 7px; }
+    body.nav-open .nav-toggle span { background: transparent; }
+    body.nav-open .nav-toggle span::before { top: 0; transform: rotate(45deg); }
+    body.nav-open .nav-toggle span::after { top: 0; transform: rotate(-45deg); }
+
+    /* ---------- hero ---------- */
+    .hero {
+      position: relative;
+      min-height: clamp(620px, calc(100svh - var(--nav-h)), 820px);
+      display: flex;
+      align-items: center;
+      padding: 64px 0 80px;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 70% 60% at 18% 30%, rgba(232, 137, 45, 0.16), transparent 60%),
+        radial-gradient(ellipse 50% 50% at 88% 70%, rgba(196, 92, 20, 0.12), transparent 55%),
+        linear-gradient(180deg, #0c0a09 0%, #120e0b 55%, #0a0908 100%);
+      pointer-events: none;
+    }
+    .hero-bg::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.4'/%3E%3C/svg%3E");
+      opacity: 0.07;
+      mix-blend-mode: overlay;
+    }
+    .hero-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--orange);
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+    .kicker::before {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: var(--orange);
+    }
+    .wordmark {
+      font-family: "Bebas Neue", sans-serif;
+      font-size: clamp(4.2rem, 11vw, 8.2rem);
+      letter-spacing: 0.04em;
+      line-height: 0.86;
+      color: var(--white);
+    }
+    .wordmark em {
+      font-style: normal;
+      color: var(--orange);
+      text-shadow: 0 0 32px rgba(232, 137, 45, 0.35);
+    }
+    .hero-engraving {
+      font-family: "Outfit", sans-serif;
+      font-size: clamp(0.78rem, 1.4vw, 0.95rem);
+      letter-spacing: 0.38em;
+      text-transform: uppercase;
+      color: var(--silver);
+      margin: 10px 0 6px;
+      font-weight: 500;
+    }
+    .hero-script {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-style: italic;
+      font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+      color: var(--cream);
+      font-weight: 500;
+      margin-bottom: 22px;
+    }
+    .hero-lead {
+      font-size: 1.12rem;
+      color: var(--text-dim);
+      max-width: 34rem;
+      margin-bottom: 10px;
+    }
+    .hero-cats {
+      color: var(--silver);
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+    }
+    .hero-tag {
+      color: var(--cream);
+      font-weight: 500;
+      margin-bottom: 32px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    .hero-collage {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 14px;
+      min-height: 460px;
+    }
+    .ph {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(232, 137, 45, 0.18);
+      min-height: 140px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      isolation: isolate;
+    }
+    .ph::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+    }
+    .ph-label {
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(243, 238, 230, 0.72);
+      padding: 14px 16px;
+      background: linear-gradient(transparent, rgba(0,0,0,0.62));
+    }
+    .ph-hat::before {
+      background:
+        radial-gradient(ellipse 80% 50% at 50% 30%, rgba(232,137,45,0.08), transparent 55%),
+        linear-gradient(160deg, #2a241c, #121110 60%, #1c140e);
+    }
+    .ph-tumbler::before {
+      background:
+        linear-gradient(90deg, transparent 32%, rgba(200,200,210,0.18) 38%, transparent 46%),
+        radial-gradient(ellipse 40% 70% at 50% 50%, #2c2e32 0 34%, transparent 36%),
+        linear-gradient(200deg, #1a1c20, #0e0e10);
+    }
+    .ph-wood::before {
+      background:
+        repeating-linear-gradient(90deg, #3a2414 0 3px, #2a1a10 3px 7px, #4a3020 7px 8px, #24160e 8px 12px),
+        linear-gradient(#2a1c12, #1a100a);
+      background-blend-mode: overlay, normal;
+    }
+    .ph-wood::after {
+      content: "";
+      position: absolute;
+      inset: 22% 18%;
+      border: 1px solid rgba(232, 137, 45, 0.28);
+      border-radius: 4px;
+      box-shadow: inset 0 0 20px rgba(232, 137, 45, 0.08);
+      z-index: -1;
+      pointer-events: none;
+    }
+    .ph-cards::before {
+      background:
+        linear-gradient(135deg, transparent 40%, rgba(232,137,45,0.2) 100%),
+        linear-gradient(#1a1a1c, #101012);
+    }
+    .ph-cards .card-stack {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+    }
+    .ph-cards .card-stack i {
+      position: absolute;
+      width: 58%;
+      height: 42%;
+      border-radius: 6px;
+      border: 1px solid rgba(212, 208, 200, 0.2);
+      background: linear-gradient(145deg, #2a2a2e, #161618);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+    .ph-cards .card-stack i:nth-child(1) { left: 14%; top: 22%; transform: rotate(-8deg); }
+    .ph-cards .card-stack i:nth-child(2) { left: 22%; top: 30%; transform: rotate(4deg); border-color: rgba(232,137,45,0.35); }
+
+    .ph-tall { grid-row: span 2; min-height: 100%; }
+
+    /* ---------- sections shared ---------- */
+    section { position: relative; scroll-margin-top: calc(var(--nav-h) + 12px); }
+    .section {
+      padding: 96px 0;
+    }
+    .section-head {
+      max-width: 640px;
+      margin-bottom: 48px;
+    }
+    .section-head.center {
+      margin-inline: auto;
+      text-align: center;
+    }
+    .eyebrow {
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--orange);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .section-head h2 {
+      font-family: "Bebas Neue", sans-serif;
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      letter-spacing: 0.04em;
+      line-height: 0.95;
+      color: var(--white);
+      margin-bottom: 14px;
+    }
+    .section-head p { color: var(--text-dim); font-size: 1.05rem; }
+
+    /* ---------- products ---------- */
+    .products {
+      background:
+        linear-gradient(180deg, #0a0908 0%, #110e0b 100%);
+      border-top: 1px solid var(--line);
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 18px;
+    }
+    .product-card {
+      grid-column: span 2;
+      background: var(--bg-card);
+      border: 1px solid rgba(232, 137, 45, 0.14);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(232, 137, 45, 0.4);
+    }
+    .product-card:nth-child(4),
+    .product-card:nth-child(5) { grid-column: span 3; }
+    .product-ph {
+      height: 180px;
+      position: relative;
+    }
+    .product-card:nth-child(4) .product-ph,
+    .product-card:nth-child(5) .product-ph { height: 200px; }
+    .product-body { padding: 22px 22px 26px; }
+    .product-body h3 {
+      font-family: "Bebas Neue", sans-serif;
+      font-size: 1.55rem;
+      letter-spacing: 0.04em;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+    .product-body p { color: var(--text-dim); font-size: 0.95rem; }
+
+    .ph-seasonal::before {
+      background:
+        radial-gradient(circle at 70% 30%, rgba(232,137,45,0.25), transparent 40%),
+        repeating-linear-gradient(90deg, #3a2414 0 3px, #2a1a10 3px 8px),
+        #2a1c12;
+    }
+    .icon-row {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0.85;
+    }
+    .icon-row svg { width: 72px; height: 72px; filter: drop-shadow(0 0 10px rgba(232,137,45,0.3)); }
+    .hero-collage .icon-row svg { width: 88px; height: 88px; }
+
+    /* ---------- process ---------- */
+    .process {
+      background: #100e0c;
+      border-top: 1px solid var(--line);
+      padding: 88px 0;
+    }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      position: relative;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .steps > li { list-style: none; }
+    .steps::before {
+      content: "";
+      position: absolute;
+      top: 36px;
+      left: 8%;
+      right: 8%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--orange), transparent);
+      opacity: 0.45;
+    }
+    .step {
+      text-align: center;
+      position: relative;
+      padding: 0 8px;
+    }
+    .step-num {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-family: "Bebas Neue", sans-serif;
+      font-size: 1.7rem;
+      letter-spacing: 0.06em;
+      color: var(--orange);
+      background: #161310;
+      border: 1px solid rgba(232, 137, 45, 0.45);
+      box-shadow: 0 0 0 8px #100e0c, 0 0 24px rgba(232, 137, 45, 0.2);
+    }
+    .step h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+    .step p { color: var(--text-dim); font-size: 0.92rem; }
+
+    /* ---------- hat bar ---------- */
+    .hatbar {
+      background:
+        radial-gradient(ellipse 80% 50% at 10% 0%, #fdeef1, transparent 50%),
+        linear-gradient(180deg, #faf6f3, var(--blush));
+      color: #2a1a1c;
+      padding: 96px 0;
+    }
+    .hatbar .eyebrow { color: var(--rose-deep); }
+    .hatbar .section-head h2 { color: #2a1218; }
+    .hatbar .section-head p { color: #5c4046; }
+    .hatbar-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .hat-steps { display: flex; flex-direction: column; gap: 16px; margin: 28px 0 32px; }
+    .hat-step {
+      display: grid;
+      grid-template-columns: 48px 1fr;
+      gap: 14px;
+      align-items: start;
+      background: rgba(255,255,255,0.62);
+      border: 1px solid rgba(196, 91, 108, 0.18);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    .hat-step b {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #2a1218;
+      color: #f7ecee;
+      font-family: "Bebas Neue", sans-serif;
+      font-size: 1.3rem;
+      letter-spacing: 0.06em;
+    }
+    .hat-step h3 { font-size: 1.02rem; font-weight: 600; color: #2a1218; margin-bottom: 2px; }
+    .hat-step p { color: #5c4046; font-size: 0.92rem; }
+    .hat-collage {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      grid-template-rows: 200px 160px;
+      gap: 14px;
+    }
+    .hat-ph {
+      border-radius: 20px;
+      overflow: hidden;
+      position: relative;
+      border: 1px solid rgba(196, 91, 108, 0.22);
+      box-shadow: 0 16px 40px rgba(80, 30, 40, 0.1);
+    }
+    .hat-ph span {
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      padding: 12px 14px;
+      font-size: 0.65rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.85);
+      background: linear-gradient(transparent, rgba(42,18,24,0.7));
+    }
+    .hat-ph.a {
+      grid-row: span 2;
+      background:
+        radial-gradient(circle at 50% 38%, rgba(255,255,255,0.55), transparent 34%),
+        linear-gradient(165deg, #f7e6e9 0%, #e8b7c0 48%, #c45b6c 100%);
+    }
+    .hat-ph.a::before {
+      content: "";
+      position: absolute;
+      inset: 18px;
+      border: 1px solid rgba(255,255,255,0.45);
+      border-radius: 16px;
+      pointer-events: none;
+    }
+    .hat-ph.a::after {
+      content: "";
+      position: absolute;
+      width: 86px;
+      height: 54px;
+      left: 50%;
+      top: 44%;
+      transform: translate(-50%, -50%);
+      border: 2px solid rgba(42,18,24,0.28);
+      border-bottom-width: 10px;
+      border-radius: 50% 50% 40% 40%;
+      box-shadow: 0 14px 0 -6px rgba(42,18,24,0.2);
+      pointer-events: none;
+    }
+    .hat-ph.b {
+      background:
+        linear-gradient(160deg, #fff 0%, #f7ecee 40%, #e8c4ca);
+    }
+    .hat-ph.b::after {
+      content: "";
+      position: absolute;
+      width: 70px;
+      height: 54px;
+      left: 50%;
+      top: 42%;
+      transform: translate(-50%, -50%) rotate(-8deg);
+      border-radius: 6px;
+      background: linear-gradient(145deg, #5a3a22, #2a1a10);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+      border: 2px solid #c9a227;
+    }
+    .hat-ph.c {
+      background:
+        radial-gradient(circle at 50% 45%, rgba(196,91,108,0.2), transparent 42%),
+        repeating-linear-gradient(90deg, #f7ecee 0 8px, #f3dce0 8px 9px),
+        linear-gradient(#fff, #f3dce0);
+    }
+
+    /* ---------- events ---------- */
+    .events {
+      background: var(--bg-2);
+      border-top: 1px solid var(--line);
+    }
+    .event-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+    .event-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(232, 137, 45, 0.14);
+      border-radius: 20px;
+      padding: 32px;
+      min-height: 240px;
+      display: flex;
+      flex-direction: column;
+    }
+    .event-card.upcoming {
+      border-style: dashed;
+      border-color: rgba(212, 208, 200, 0.22);
+      background: #141210;
+    }
+    .badge {
+      display: inline-flex;
+      align-self: flex-start;
+      font-size: 0.68rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    .badge-past {
+      color: var(--orange);
+      background: rgba(232, 137, 45, 0.12);
+      border: 1px solid rgba(232, 137, 45, 0.28);
+    }
+    .badge-soon {
+      color: var(--silver);
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(212, 208, 200, 0.18);
+    }
+    .event-card h3 {
+      font-family: "Bebas Neue", sans-serif;
+      font-size: 2rem;
+      letter-spacing: 0.03em;
+      color: var(--white);
+      line-height: 1.05;
+      margin-bottom: 10px;
+    }
+    .event-meta { color: var(--text-dim); font-size: 0.98rem; }
+    .event-meta li {
+      list-style: none;
+      padding-left: 0;
+      margin: 6px 0;
+      display: flex;
+      gap: 10px;
+    }
+    .event-meta svg { flex: 0 0 18px; margin-top: 3px; opacity: 0.8; }
+    .event-card p { color: var(--text-dim); margin-top: 12px; }
+
+    /* ---------- business ---------- */
+    .biz {
+      background:
+        linear-gradient(180deg, #110e0b, #0c0a09);
+      border-top: 1px solid var(--line);
+    }
+    .biz-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .biz-copy h2 {
+      font-family: "Bebas Neue", sans-serif;
+      font-size: clamp(2.4rem, 5vw, 3.5rem);
+      letter-spacing: 0.04em;
+      line-height: 0.95;
+      color: var(--white);
+      margin: 12px 0 16px;
+    }
+    .biz-copy p { color: var(--text-dim); font-size: 1.05rem; margin-bottom: 14px; }
+    .biz-visual {
+      min-height: 360px;
+      border-radius: 22px;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(232, 137, 45, 0.2);
+      background:
+        linear-gradient(145deg, rgba(232,137,45,0.08), transparent 40%),
+        linear-gradient(#1a1612, #100e0c);
+    }
+    .biz-visual .sheet {
+      position: absolute;
+      width: 58%;
+      height: 46%;
+      border-radius: 8px;
+      background: linear-gradient(160deg, #2c2c30, #161618);
+      border: 1px solid rgba(212,208,200,0.22);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    }
+    .biz-visual .sheet:nth-child(1) { left: 12%; top: 18%; transform: rotate(-9deg); }
+    .biz-visual .sheet:nth-child(2) { left: 28%; top: 32%; transform: rotate(5deg); border-color: rgba(232,137,45,0.4); }
+    .biz-visual .sheet:nth-child(2)::before {
+      content: "";
+      position: absolute;
+      width: 36px;
+      height: 36px;
+      left: 16px;
+      top: 16px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 40% 40%, #ffb347, #c45c14);
+      opacity: 0.9;
+    }
+    .biz-visual .cap {
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      padding: 16px 20px;
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(243,238,230,0.75);
+      background: linear-gradient(transparent, rgba(0,0,0,0.7));
+    }
+
+    /* ---------- form ---------- */
+    .order {
+      background: #0e0c0a;
+      border-top: 1px solid var(--line);
+    }
+    .order-grid {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 56px;
+      align-items: start;
+    }
+    .order-copy p { color: var(--text-dim); margin-bottom: 18px; }
+    .order-copy a.email {
+      color: var(--orange-hot);
+      font-weight: 600;
+    }
+    .order-copy a.email:hover { text-decoration: underline; }
+    .contact-list { list-style: none; margin-top: 22px; color: var(--text-dim); }
+    .contact-list li { display: flex; gap: 12px; margin: 12px 0; align-items: flex-start; }
+    .contact-list svg { flex: 0 0 20px; margin-top: 2px; color: var(--orange); }
+
+    .form {
+      background: var(--bg-card);
+      border: 1px solid rgba(232, 137, 45, 0.16);
+      border-radius: 22px;
+      padding: 32px;
+    }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .field { margin-bottom: 16px; }
+    .field label {
+      display: block;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--silver);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      background: #100e0c;
+      border: 1px solid rgba(232, 137, 45, 0.2);
+      border-radius: 12px;
+      padding: 12px 14px;
+      color: var(--cream);
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--orange);
+      box-shadow: 0 0 0 3px rgba(232, 137, 45, 0.15);
+    }
+    .field textarea { min-height: 120px; resize: vertical; }
+    .field select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath stroke='%23e8892d' stroke-width='1.5' d='M1 1l5 5 5-5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 36px; }
+    .upload {
+      border: 1px dashed rgba(232, 137, 45, 0.4);
+      border-radius: 12px;
+      padding: 22px 16px;
+      text-align: center;
+      color: var(--text-dim);
+      background: #100e0c;
+      cursor: pointer;
+    }
+    .upload:hover { border-color: var(--orange); }
+    .upload strong { display: block; color: var(--cream); font-weight: 600; margin-bottom: 4px; }
+    .upload input { display: none; }
+    .form-note {
+      display: none;
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: rgba(232, 137, 45, 0.1);
+      border: 1px solid rgba(232, 137, 45, 0.3);
+      color: var(--cream);
+      font-size: 0.95rem;
+    }
+    .form-note.show { display: block; }
+    .form .btn { width: 100%; margin-top: 8px; }
+
+    /* ---------- footer ---------- */
+    footer {
+      background: #070605;
+      border-top: 1px solid var(--line);
+      padding: 48px 0 28px;
+    }
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 40px;
+      align-items: flex-start;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(232, 137, 45, 0.12);
+    }
+    .footer-brand p {
+      color: var(--text-dim);
+      max-width: 28rem;
+      margin-top: 14px;
+      font-size: 0.95rem;
+    }
+    .footer-cols {
+      display: flex;
+      gap: 64px;
+    }
+    .footer-cols h3 {
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 14px;
+    }
+    .footer-cols a, .footer-cols p {
+      color: var(--silver);
+      display: block;
+      margin: 8px 0;
+      font-size: 0.95rem;
+    }
+    .footer-cols a:hover { color: var(--white); }
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-top: 22px;
+      color: var(--silver-dim);
+      font-size: 0.85rem;
+    }
+    .fb-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--silver) !important;
+    }
+
+    /* ---------- responsive ---------- */
+    @media (max-width: 960px) {
+      .hero-grid, .hatbar-grid, .biz-grid, .order-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .hero-collage { min-height: 340px; }
+      .steps { grid-template-columns: 1fr 1fr; gap: 32px 16px; }
+      .steps::before { display: none; }
+      .product-grid { grid-template-columns: 1fr 1fr; }
+      .product-card,
+      .product-card:nth-child(4),
+      .product-card:nth-child(5) { grid-column: span 1; }
+      .nav-cta { display: none; }
+      .footer-top { flex-direction: column; }
+    }
+    @media (max-width: 760px) {
+      :root { --nav-h: 66px; }
+      .nav-toggle { display: block; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: var(--nav-h);
+        left: 0; right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        background: rgba(9, 8, 7, 0.97);
+        border-bottom: 1px solid var(--line);
+        padding: 12px 20px 20px;
+      }
+      body.nav-open .nav-links { display: flex; }
+      .nav-links a { padding: 12px 4px; border-bottom: 1px solid rgba(232,137,45,0.12); }
+      .nav-links a::after { display: none; }
+      .section, .hatbar, .process { padding: 72px 0; }
+      .form-row, .event-grid { grid-template-columns: 1fr; }
+      .product-grid { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: 1fr; }
+      .hero { padding: 40px 0 56px; min-height: auto; }
+      .wordmark { letter-spacing: 0.02em; }
+      .hero-engraving { letter-spacing: 0.22em; }
+      .footer-cols { flex-direction: column; gap: 28px; }
+      .form { padding: 22px 18px; }
+      .wrap, .nav-inner { width: min(var(--max), calc(100% - 32px)); }
+      .hat-collage { grid-template-rows: 220px 140px 140px; grid-template-columns: 1fr; }
+      .hat-ph.a { grid-row: span 1; min-height: 220px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="logo" href="#top" aria-label="EtchPro Laser home">
+        <svg class="logo-mark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="g" x1="20%" y1="0%" x2="90%" y2="100%">
+              <stop offset="0%" stop-color="#FFD08A"/>
+              <stop offset="45%" stop-color="#F0A03A"/>
+              <stop offset="100%" stop-color="#C45C14"/>
+            </linearGradient>
+            <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="5" result="b"/>
+              <feMerge>
+                <feMergeNode in="b"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+          <circle cx="100" cy="100" r="94" fill="none" stroke="#E8892D" stroke-width="2" opacity="0.4" filter="url(#glow)"/>
+          <circle cx="100" cy="100" r="86" fill="#0a0a0a"/>
+          <circle cx="100" cy="100" r="86" fill="none" stroke="url(#g)" stroke-width="5"/>
+          <circle cx="100" cy="100" r="77" fill="none" stroke="#f0a03a" stroke-width="1" opacity="0.35"/>
+          <path fill="url(#g)" d="M48 58h54v16H70v16h28v15H70v22h34v16H48z"/>
+          <path fill="url(#g)" d="M112 58h30c20 0 34 12 34 31s-14 31-34 31h-14v32h-16V58zm16 15v32h14c11 0 18-7 18-16s-7-16-18-16h-14z"/>
+        </svg>
+        <span class="logo-word">
+          <span class="wm">ETCH<span>PRO</span></span>
+          <span class="sub">Laser Engraving</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#make">What we make</a></li>
+        <li><a href="#orders">Custom orders</a></li>
+        <li><a href="#hatbar">Hat Bar</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#business">Business</a></li>
+        <li><a href="#request">Contact</a></li>
+      </ul>
+      <a class="btn btn-primary nav-cta" href="#request">Request a custom order</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker">Gift shop · Fort Worth, Texas</p>
+          <h1 class="wordmark">ETCH<em>PRO</em></h1>
+          <p class="hero-engraving">Laser Engraving</p>
+          <p class="hero-script">Made in Fort Worth, Texas</p>
+          <p class="hero-lead">Custom gifts &amp; laser engraving in Fort Worth, TX</p>
+          <p class="hero-cats">Hats · Tumblers · Gifts · Business &amp; Promotional Items</p>
+          <p class="hero-tag">Personalized for you. Made by EtchPro. Message us for custom orders!</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#request">Request a custom order</a>
+            <a class="btn btn-ghost" href="#hatbar">See the Hat Bar</a>
+          </div>
+        </div>
+        <div class="hero-collage" aria-hidden="true">
+          <div class="ph ph-hat ph-tall">
+            <div class="icon-row">
+              <svg viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 40c8-4 14-6 26-6s18 2 26 6" stroke="#e8892d" stroke-width="2" stroke-linecap="round"/>
+                <path d="M18 40c0-12 8-22 18-22s18 10 18 22" stroke="#e8892d" stroke-width="2"/>
+                <rect x="28" y="30" width="16" height="12" rx="2" stroke="#d4d0c8" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <span class="ph-label">Photo placeholder · Hats with leather patches</span>
+          </div>
+          <div class="ph ph-tumbler">
+            <div class="icon-row">
+              <svg viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M24 14h20c2 0 4 2 4 6v28c0 8-6 14-14 14s-14-6-14-14V20c0-4 2-6 4-6z" stroke="#e8892d" stroke-width="2"/>
+                <path d="M48 20h6c4 0 7 3 7 8s-3 8-7 8h-6" stroke="#e8892d" stroke-width="2"/>
+                <path d="M28 28h12" stroke="#d4d0c8" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="ph-label">Photo placeholder · Tumblers</span>
+          </div>
+          <div class="ph ph-wood">
+            <div class="icon-row">
+              <svg viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="12" y="18" width="48" height="36" rx="3" stroke="#e8892d" stroke-width="2"/>
+                <path d="M22 36h28M28 44h16" stroke="#d4d0c8" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="ph-label">Photo placeholder · Wood signs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products" id="make">
+      <div class="wrap">
+        <div class="section-head center">
+          <p class="eyebrow">The shop</p>
+          <h2>What we make</h2>
+          <p>Custom gifts and laser engraving, personalized for you and made in Fort Worth, Texas.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-ph ph ph-tumbler">
+              <div class="icon-row">
+                <svg viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M24 14h20c2 0 4 2 4 6v28c0 8-6 14-14 14s-14-6-14-14V20c0-4 2-6 4-6z" stroke="#e8892d" stroke-width="2"/>
+                  <path d="M48 20h6c4 0 7 3 7 8s-3 8-7 8h-6" stroke="#e8892d" stroke-width="2"/>
+                  <path d="M28 28h12" stroke="#d4d0c8" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <span class="ph-label">Photo placeholder</span>
+            </div>
+            <div class="product-body">
+              <h3>Tumblers &amp; Mugs</h3>
+              <p>Engraved tumblers and mugs, personalized for you.</p>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-ph ph ph-hat">
+              <div class="icon-row">
+                <svg viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M10 40c8-4 14-6 26-6s18 2 26 6" stroke="#e8892d" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M18 40c0-12 8-22 18-22s18 10 18 22" stroke="#e8892d" stroke-width="2"/>
+                  <rect x="28" y="30" width="16" height="12" rx="2" stroke="#d4d0c8" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <span class="ph-label">Photo placeholder</span>
+            </div>
+            <div class="product-body">
+              <h3>Hats with Leather Patches</h3>
+              <p>Hats finished with a leather patch — including the EtchPro Hat Bar at markets.</p>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-ph ph ph-wood">
+              <div class="icon-row">
+                <svg viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect x="12" y="18" width="48" height="36" rx="3" stroke="#e8892d" stroke-width="2"/>
+                  <path d="M22 36h28M28 44h16" stroke="#d4d0c8" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <span class="ph-label">Photo placeholder</span>
+            </div>
+            <div class="product-body">
+              <h3>Wood Signs, Boards &amp; Plaques</h3>
+              <p>Engraved wood signs, cutting boards, and plaques.</p>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-ph ph ph-cards">
+              <div class="card-stack" aria-hidden="true"><i></i><i></i></div>
+              <span class="ph-label">Photo placeholder</span>
+            </div>
+            <div class="product-body">
+              <h3>Business &amp; Promotional Items</h3>
+              <p>Business cards and promotional items for shops, teams, and events.</p>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-ph ph ph-seasonal">
+              <div class="icon-row">
+                <svg viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M36 12v10M36 50v10M12 36h10M50 36h10M20 20l7 7M45 45l7 7M52 20l-7 7M27 45l-7 7" stroke="#e8892d" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="36" cy="36" r="8" stroke="#d4d0c8" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <span class="ph-label">Photo placeholder</span>
+            </div>
+            <div class="product-body">
+              <h3>Seasonal &amp; Holiday Pieces</h3>
+              <p>Seasonal and holiday pieces, made to order.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="orders">
+      <div class="wrap">
+        <div class="section-head center">
+          <p class="eyebrow">Simple from the start</p>
+          <h2>How custom orders work</h2>
+          <p>Orders come in by message. Tell us what you have in mind — we’ll take it from there.</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <div class="step-num">01</div>
+            <h3>Message us</h3>
+            <p>Reach out on Facebook or email us to start your custom order.</p>
+          </li>
+          <li class="step">
+            <div class="step-num">02</div>
+            <h3>Pick an item and design</h3>
+            <p>Choose what you’d like made and how you want it personalized.</p>
+          </li>
+          <li class="step">
+            <div class="step-num">03</div>
+            <h3>We engrave</h3>
+            <p>We laser-engrave or finish your piece here in Fort Worth.</p>
+          </li>
+          <li class="step">
+            <div class="step-num">04</div>
+            <h3>Pick up or delivery</h3>
+            <p>We’ll arrange pickup or delivery when your order is ready.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="hatbar" id="hatbar">
+      <div class="wrap hatbar-grid">
+        <div>
+          <div class="section-head">
+            <p class="eyebrow">A market pop-up</p>
+            <h2>The EtchPro Hat Bar</h2>
+            <p>The EtchPro Hat Bar is a pop-up at markets where you pick a hat, choose a patch, and watch it get pressed on the spot.</p>
+          </div>
+          <div class="hat-steps">
+            <div class="hat-step">
+              <b>1</b>
+              <div>
+                <h3>Pick a hat</h3>
+                <p>Choose the hat you want to take home.</p>
+              </div>
+            </div>
+            <div class="hat-step">
+              <b>2</b>
+              <div>
+                <h3>Choose a patch</h3>
+                <p>Pick the leather patch that makes it yours.</p>
+              </div>
+            </div>
+            <div class="hat-step">
+              <b>3</b>
+              <div>
+                <h3>Watch it get pressed</h3>
+                <p>We press it on the spot, while you wait.</p>
+              </div>
+            </div>
+          </div>
+          <a class="btn btn-rose" href="#events">See us at markets</a>
+        </div>
+        <div class="hat-collage" aria-hidden="true">
+          <div class="hat-ph a"><span>Photo placeholder · Hat Bar booth</span></div>
+          <div class="hat-ph b"><span>Photo placeholder · Leather patches</span></div>
+          <div class="hat-ph c"><span>Photo placeholder · Pressed on the spot</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section events" id="events">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">On the road</p>
+          <h2>Find us at markets &amp; events</h2>
+          <p>Look for the EtchPro Hat Bar and custom gifts at local markets. Upcoming dates will be posted here.</p>
+        </div>
+        <div class="event-grid">
+          <article class="event-card">
+            <span class="badge badge-past">Past event</span>
+            <h3>Honeycomb Holiday Market</h3>
+            <ul class="event-meta">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+                December 5, 2026
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                Brewer High School, White Settlement
+              </li>
+            </ul>
+            <p>Thank you to everyone who stopped by the EtchPro Hat Bar.</p>
+          </article>
+          <article class="event-card upcoming">
+            <span class="badge badge-soon">Upcoming</span>
+            <h3>More dates coming soon</h3>
+            <p>Upcoming market and event dates will be posted here. Message us to book the Hat Bar for your event, or to find out where we’ll be next.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section biz" id="business">
+      <div class="wrap biz-grid">
+        <div class="biz-copy">
+          <p class="eyebrow">For shops, teams &amp; events</p>
+          <h2>Business &amp; promotional orders</h2>
+          <p>Need business cards or promotional items? EtchPro can personalize pieces for your shop, team, or event.</p>
+          <p>Message us with the item, quantity, and any artwork you already have — we’ll help you get it made.</p>
+          <a class="btn btn-primary" href="#request">Start a business order</a>
+        </div>
+        <div class="biz-visual" aria-hidden="true">
+          <div class="sheet"></div>
+          <div class="sheet"></div>
+          <div class="cap">Photo placeholder · Business cards &amp; promotional items</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section order" id="request">
+      <div class="wrap order-grid">
+        <div class="order-copy">
+          <p class="eyebrow">Let’s make it</p>
+          <div class="section-head">
+            <h2>Request a custom order</h2>
+            <p>Tell us what you’d like engraved or personalized. Prefer to message? Reach us on Facebook or email <a class="email" href="mailto:Etchprolaser@gmail.com">Etchprolaser@gmail.com</a>.</p>
+          </div>
+          <ul class="contact-list">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+              <span><a class="email" href="mailto:Etchprolaser@gmail.com">Etchprolaser@gmail.com</a></span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span>Fort Worth, TX 76179</span>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V5h-3c-2.2 0-4 1.8-4 4v2H7v3h3v7h3v-7h3.2l.8-3H13V9c0-.6.4-1 1-1z"/></svg>
+              <span><a href="https://www.facebook.com/profile.php?id=61588126539130">Message us on Facebook</a></span>
+            </li>
+          </ul>
+        </div>
+        <form class="form" id="order-form" action="#" method="post">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="item">Item type</label>
+              <select id="item" name="item">
+                <option value="" selected disabled>Select an item</option>
+                <option>Hat</option>
+                <option>Tumbler</option>
+                <option>Mug</option>
+                <option>Wood sign</option>
+                <option>Cutting board</option>
+                <option>Plaque</option>
+                <option>Business cards</option>
+                <option>Promotional item</option>
+                <option>Seasonal or holiday piece</option>
+                <option>Other / not sure</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="qty">Quantity</label>
+              <input id="qty" name="qty" type="number" min="1" step="1" placeholder="How many?" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="details">Details</label>
+            <textarea id="details" name="details" placeholder="Tell us about the design, wording, colors, or event…"></textarea>
+          </div>
+          <div class="field">
+            <label for="file">File upload</label>
+            <label class="upload">
+              <input id="file" name="file" type="file" />
+              <strong>Drop a file or click to upload</strong>
+              Artwork, a logo, or a reference photo
+            </label>
+          </div>
+          <button class="btn btn-primary" type="submit">Request a custom order</button>
+          <p class="form-note" id="form-note" role="status">This homepage is a preview, so the form doesn’t send yet. Email <a class="email" href="mailto:Etchprolaser@gmail.com">Etchprolaser@gmail.com</a> or message EtchPro on Facebook to place an order.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="logo" href="#top" aria-label="EtchPro Laser home">
+            <svg class="logo-mark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="gf" x1="20%" y1="0%" x2="90%" y2="100%">
+                  <stop offset="0%" stop-color="#FFD08A"/>
+                  <stop offset="45%" stop-color="#F0A03A"/>
+                  <stop offset="100%" stop-color="#C45C14"/>
+                </linearGradient>
+              </defs>
+              <circle cx="100" cy="100" r="86" fill="#0a0a0a"/>
+              <circle cx="100" cy="100" r="86" fill="none" stroke="url(#gf)" stroke-width="5"/>
+              <path fill="url(#gf)" d="M48 58h54v16H70v16h28v15H70v22h34v16H48z"/>
+              <path fill="url(#gf)" d="M112 58h30c20 0 34 12 34 31s-14 31-34 31h-14v32h-16V58zm16 15v32h14c11 0 18-7 18-16s-7-16-18-16h-14z"/>
+            </svg>
+            <span class="logo-word">
+              <span class="wm">ETCH<span>PRO</span></span>
+              <span class="sub">Laser Engraving</span>
+            </span>
+          </a>
+          <p>Custom gifts &amp; laser engraving. Personalized for you. Made in Fort Worth, Texas.</p>
+        </div>
+        <div class="footer-cols">
+          <div>
+            <h3>Visit</h3>
+            <p>Fort Worth, TX 76179</p>
+            <p>Gift shop</p>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <a href="mailto:Etchprolaser@gmail.com">Etchprolaser@gmail.com</a>
+            <a class="fb-link" href="https://www.facebook.com/profile.php?id=61588126539130">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H8v3h3v7h3v-7h3l1-3h-4V9c0-.6.4-1 1-1z"/></svg>
+              Facebook
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>EtchPro Laser Engraving · Made in Fort Worth, Texas</p>
+        <p>Message us for custom orders</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector(".nav-toggle");
+    toggle.addEventListener("click", () => {
+      const open = document.body.classList.toggle("nav-open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    });
+    document.querySelectorAll(".nav-links a").forEach((a) => {
+      a.addEventListener("click", () => {
+        document.body.classList.remove("nav-open");
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "Open menu");
+      });
+    });
+    document.getElementById("order-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      document.getElementById("form-note").classList.add("show");
+    });
+    const file = document.getElementById("file");
+    const upload = file.closest(".upload");
+    file.addEventListener("change", () => {
+      if (file.files && file.files[0]) {
+        upload.querySelector("strong").textContent = file.files[0].name;
+      }
+    });
+  </script>
+</body>
+</html>
